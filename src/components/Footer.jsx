@@ -34,7 +34,7 @@ export function CTA() {
               Let's Connect
             </a>
             <a 
-              href="/Arivuselvi_Resume.pdf" 
+              href="/arivuselvi_resume_uiux.pdf" 
               target="_blank" rel="noreferrer"
               className="px-10 py-5 bg-transparent border border-cream/30 text-cream text-sm font-semibold tracking-wider uppercase rounded-full hover:bg-cream/10 transition-colors duration-300 text-center"
             >
@@ -75,7 +75,7 @@ export function Footer() {
           <div className="md:col-span-5">
             <a href="#" className="font-serif text-3xl font-bold tracking-tight text-ink mb-6 block">ARIVU.</a>
             <p className="text-muted text-sm max-w-xs mx-auto md:mx-0 mb-8">
-              A creative design studio focused on building digital experiences with purpose and precision.
+              A creative designer focused on building digital experiences with purpose and precision.
             </p>
             
           </div>

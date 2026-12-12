@@ -19,9 +19,7 @@ export default function SmartOpzCaseStudy() {
     { id: 'content', title: 'How I solved' },
     { id: 'language', title: 'Design' },
     { id: 'alignment', title: 'Team Alignment' },
-    { id: 'results', title: 'Results' },
-    { id: 'learned', title: 'What I Learned' },
-    { id: 'next', title: "What's Next" }
+    { id: 'learned', title: 'What I Learned' }
   ];
 
   useEffect(() => {
@@ -330,26 +328,9 @@ export default function SmartOpzCaseStudy() {
             </div>
           </section>
 
-          <section id="results" className="scroll-mt-32">
-            <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: false, margin: '-50px' }} transition={{ duration: 0.5 }} className="font-serif text-3xl md:text-4xl font-medium text-white mb-8 pb-4 border-b border-white/10 flex items-center">
-              <span className="text-white/40 mr-4 text-2xl font-mono tracking-widest">10</span> Results
-            </motion.h2>
-            <div className="space-y-6 text-white/70 text-base md:text-[17px] font-medium leading-loose mb-8">
-              <p>SmartOpz is live and used daily inside the client's own company (not yet by their customers). The core workflows and unified system have generally worked well for people; some users still find configuration confusing, which we're actively working on.</p>
-            </div>
-
-            
-            <div className="space-y-4 text-base md:text-[17px] font-medium leading-loose">
-              <p className="text-white/70 leading-relaxed">We keep iterating based on this feedback. It's an ongoing process, not a finished product.</p>
-              <div className="p-6 bg-white/5 border border-white/10 rounded-xl text-sm italic text-white/50">
-                Note: SmartOpz doesn't yet have a usage-analytics dashboard, so results here are qualitative — drawn from direct client feedback rather than measured funnel or adoption numbers.
-              </div>
-            </div>
-          </section>
-
           <section id="learned" className="scroll-mt-32">
             <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: false, margin: '-50px' }} transition={{ duration: 0.5 }} className="font-serif text-3xl md:text-4xl font-medium text-white mb-8 pb-4 border-b border-white/10 flex items-center">
-              <span className="text-white/40 mr-4 text-2xl font-mono tracking-widest">11</span> What I Learned
+              <span className="text-white/40 mr-4 text-2xl font-mono tracking-widest">10</span> What I Learned
             </motion.h2>
             
             <div className="grid grid-cols-1 md:grid-cols-[60px_1fr] gap-6 items-start py-8 border-b border-white/10">
@@ -360,21 +341,17 @@ export default function SmartOpzCaseStudy() {
               </div>
             </div>
             
-            <div className="grid grid-cols-1 md:grid-cols-[60px_1fr] gap-6 items-start py-8">
+            <div className="grid grid-cols-1 md:grid-cols-[60px_1fr] gap-6 items-start py-8 border-b border-white/10">
               <div className="font-bold text-white/40 font-mono text-xl mt-1">02</div>
               <div>
                 <h4 className="font-bold mb-2 text-white/90 text-lg">Sketch before you commit</h4>
                 <p className="text-white/70 text-base leading-relaxed">For ticketing and CAPEX/OPEX, I sketched a few options and weighed trade-offs before picking one — rather than committing early and fixing it later. Even so, we missed some edge cases and had to work around technical limits.</p>
               </div>
             </div>
-          </section>
 
-          <section id="next" className="scroll-mt-32">
-            <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: false, margin: '-50px' }} transition={{ duration: 0.5 }} className="font-serif text-3xl md:text-4xl font-medium text-white mb-8 pb-4 border-b border-white/10 flex items-center">
-              <span className="text-white/40 mr-4 text-2xl font-mono tracking-widest">12</span> Next Step
-            </motion.h2>
-            <div className="space-y-6 text-white/70 text-base md:text-[17px] font-medium leading-loose">
-              <p>We strive to give our best. I visit the app regularly and test flows at random, which often brings a new edge case to light. I'm also fortunate to have a client call every week, and together we keep finding ways to make the product better, every day. Whenever a new idea comes up, I reason through it carefully before we build it, so each change makes the product a little better than before. It's a continuous process, and one we genuinely enjoy being part of.</p>
+            <div className="space-y-6 text-white/70 text-base md:text-[17px] font-medium leading-loose pt-8">
+              <p>Every product is an ongoing learning process. During my time working on this project, I regularly explored the app, tested different flows, and uncovered edge cases that helped improve the overall experience. Weekly client discussions also brought fresh perspectives and opportunities to refine the product. Every new idea was carefully evaluated before implementation, ensuring that each change added meaningful value to the product.</p>
+              <p>Looking back, it was a continuous process of learning, testing, and improving, and one that made this project a valuable design experience.</p>
             </div>
           </section>
 

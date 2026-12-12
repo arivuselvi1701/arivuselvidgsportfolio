@@ -3,10 +3,9 @@ import { motion } from 'framer-motion';
 
 const experiences = [
   {
-    date: '03/2025 – PRESENT',
+    date: '03/2025 – 09/2026',
     title: 'Product Designer',
     company: 'Grey Feathers',
-    badge: 'CURRENT',
     bullets: [
       'Skilled in both manual product design using components, variables, and design systems, as well as AI-powered design tools for faster workflows — while always keeping user experience, usability, and design consistency as the top priority.',
       'Solely Owned the end-to-end product design lifecycle, from understanding business requirements and conducting user research to designing, validating, launching, and iterating digital products.',
